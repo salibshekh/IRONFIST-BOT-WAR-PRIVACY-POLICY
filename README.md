@@ -36,7 +36,7 @@ Read our Privacy Policy here: [Privacy Policy](https://salibshekh.github.io/IRON
 
 ## 📬 Contact
 
-For feedback, bug reports, or business inquiries: `[YOUR_EMAIL_HERE]`
+For feedback, bug reports, or business inquiries: `salib.engineer@gmail.ccom`
 
 ## 📝 License
 
